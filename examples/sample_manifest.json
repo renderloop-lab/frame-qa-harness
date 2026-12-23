@@ -1,0 +1,28 @@
+{
+  "stage": "01_scene_spec",
+  "fps": 24,
+  "resolution": [320, 180],
+  "total_frames": 12,
+  "cut_frames": [6],
+  "invariants": {
+    "integer_frame_lock": true,
+    "safe_area_margin_px": { "x": 16, "y": 10 },
+    "max_black_frames": 0,
+    "black_luma_threshold": 6.0,
+    "flash_delta_threshold": 85.0,
+    "fail_on_flash_frames": true
+  },
+  "overlays": [
+    {
+      "id": "lower_third_label",
+      "shot": "shot_01",
+      "frame": 3,
+      "start_frame": 0,
+      "end_frame": 5,
+      "x": 24,
+      "y": 130,
+      "w": 160,
+      "h": 30
+    }
+  ]
+}
